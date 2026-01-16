@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Box, CircularProgress, Typography, useTheme, useMediaQuery, Card, CardContent, Fade } from '@mui/material';
-import Sidebar from '../components/Sidebar';
+import Sidebar from '../components/SideBar';
 import AppBarComponent from '../components/AppBarComponent';
 import TreeVisualization from '../components/TreeVisualization';
 import TreeList from '../components/TreeList';
